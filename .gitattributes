@@ -1,0 +1,24 @@
+# Keep Unity text in the repository as LF. Working copies on Windows
+# still open these files normally; this only stops line-ending noise.
+* text=auto eol=lf
+
+# Binary assets (none are in this snapshot; listed so later imports stay binary)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.exr binary
+*.fbx binary
+*.obj binary
+*.blend binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.dll binary
+*.exe binary
+*.pdb binary
+*.mdb binary
