@@ -11,6 +11,10 @@ Q 版（chibi）草地小游戏，版本 0.2.0。玩家可以在一片开阔的�
 
 这是可以在 Unity 编辑器里打开并运行的项目源码，不是已经完成打磨的商业发行版本。草地、角色和界面由脚本在运行时生成。
 
+## Windows 可玩版
+
+可以直接游玩的 Windows 构建在 Release 上，不在源码目录里：[v0.1.0-windows](https://github.com/Heus-Toknus/ruanfeng-yuanye/releases/tag/v0.1.0-windows)。下载并解压 [SoftwindWalk-windows.zip](https://github.com/Heus-Toknus/ruanfeng-yuanye/releases/download/v0.1.0-windows/SoftwindWalk-windows.zip)，然后运行 `SoftwindWalk.exe`。
+
 本仓库未附带开源许可证。
 
 ## 如何打开
@@ -46,4 +50,4 @@ Q 版（chibi）草地小游戏，版本 0.2.0。玩家可以在一片开阔的�
 
 ## English
 
-**Ruanfeng Yuanye** (软风原野) is a small Q-version (chibi) meadow game by 黑厄斯-托克纳斯, version 0.2.0. Play as 小晴 — short white hair, a loose blue sweater, and a cream skirt — and run freely across a large grassland. The project uses Unity 2022.3.62f3c1 (China LTS), the built-in render pipeline, and Mono. Install Unity 2022.3, open this folder in Unity Hub, open `Assets/Scenes/Main.unity`, and press Play. This repository is the project source, not a finished commercial release.
+**Ruanfeng Yuanye** (软风原野) is a small Q-version (chibi) meadow game by 黑厄斯-托克纳斯, version 0.2.0. Play as 小晴 — short white hair, a loose blue sweater, and a cream skirt — and run freely across a large grassland. The project uses Unity 2022.3.62f3c1 (China LTS), the built-in render pipeline, and Mono. Install Unity 2022.3, open this folder in Unity Hub, open `Assets/Scenes/Main.unity`, and press Play. This repository is the project source, not a finished commercial release. A playable Windows build is on the [v0.1.0-windows release](https://github.com/Heus-Toknus/ruanfeng-yuanye/releases/tag/v0.1.0-windows): unzip `SoftwindWalk-windows.zip` and run `SoftwindWalk.exe`.
