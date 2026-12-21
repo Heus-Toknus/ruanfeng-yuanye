@@ -48,6 +48,13 @@ Q 版（chibi）草地小游戏，版本 0.2.0。玩家可以在一片开阔的�
 
 请不要把 `Library/`、`Temp/`、`Obj/`、`Logs/`、`UserSettings/`、`Build/`、`Builds/`、`MemoryCaptures/`、`Recordings/`，或编辑器生成的 `*.csproj`、`*.sln`、`.vs/` 提交进仓库。
 
+## 开发团队与致谢
+
+- **黑厄斯-托克纳斯** — 项目创始人、游戏策划、设计与测试
+- **ChatGPT / Codex（OpenAI）** — 角色建模、骨骼动画、Unity 开发、游戏玩法与技术支持
+- **Cursor Agent** — 源码整理与仓库维护
+
+感谢所有参与《软风原野》开发的伙伴。
 ## English
 
 **Ruanfeng Yuanye** (软风原野) is a small Q-version (chibi) meadow game by 黑厄斯-托克纳斯, version 0.2.0. Play as 小晴 — short white hair, a loose blue sweater, and a cream skirt — and run freely across a large grassland. The project uses Unity 2022.3.62f3c1 (China LTS), the built-in render pipeline, and Mono. Install Unity 2022.3, open this folder in Unity Hub, open `Assets/Scenes/Main.unity`, and press Play. This repository is the project source, not a finished commercial release. A playable Windows build is on the [v0.8.1-windows release](https://github.com/Heus-Toknus/ruanfeng-yuanye/releases/tag/v0.8.1-windows): download [SoftwindWalk_v0.8.1_Windows.zip](https://github.com/Heus-Toknus/ruanfeng-yuanye/releases/download/v0.8.1-windows/SoftwindWalk_v0.8.1_Windows.zip), unzip it, and run `SoftwindWalk_v0.8.1_Windows/SoftwindWalk.exe`. This Windows playable build was made by 黑厄斯-托克纳斯 together with GPT.
